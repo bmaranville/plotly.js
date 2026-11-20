@@ -38,7 +38,7 @@ function hasColorscale(trace, containerStr, colorKey) {
     );
 }
 
-var constantAttrs = ['showscale', 'autocolorscale', 'colorscale', 'reversescale', 'colorbar'];
+var constantAttrs = ['showscale', 'autocolorscale', 'colorscale', 'reversescale', 'colorbar', 'colorscaletype'];
 var letterAttrs = ['min', 'max', 'mid', 'auto'];
 
 /**
@@ -117,10 +117,10 @@ function extractScale(cont) {
     var cmin = cOpts.min;
     var cmax = cOpts.max;
 
-    // Check if a log type is defined on the colorbar
+    // Check if a colorscale type is 'log'
     // (Colorscale.calc guarantees cmin/cmax are strictly positive whenever
     // type is still 'log' by the time we get here - see maskNonPositive)
-    var type = (cOpts.colorbar && cOpts.colorbar.type) || 'linear';
+    var type = cOpts.colorscaletype || cOpts.type || 'linear';
 
     // Convert domain boundaries to base-10 log if required
     if(type === 'log') {
@@ -220,7 +220,7 @@ function makeColorScaleFunc(specs, opts) {
 
 function makeColorScaleFuncFromTrace(trace, opts) {
     var cOpts = extractOpts(trace);
-    var type = (cOpts.colorbar && cOpts.colorbar.type) || 'linear';
+    var type = cOpts.colorscaletype || cOpts.type || 'linear';
     var baseColorFn = makeColorScaleFunc(extractScale(trace), opts);
 
     if(type !== 'log') return baseColorFn;
