@@ -119,7 +119,7 @@ function extractScale(cont) {
     // Check if a colorscale type is 'log'
     // (Colorscale.calc guarantees cmin/cmax are strictly positive whenever
     // type is still 'log' by the time we get here - see maskNonPositive)
-    var type = cOpts.colorscaletype || cOpts.type || 'linear';
+    var type = cOpts.colorscaletype || 'linear';
 
     // Convert domain boundaries to base-10 log if required
     if(type === 'log') {
@@ -218,7 +218,7 @@ function makeColorScaleFunc(specs, opts) {
 
 function makeColorScaleFuncFromTrace(trace, opts) {
     var cOpts = extractOpts(trace);
-    var type = cOpts.colorscaletype || cOpts.type || 'linear';
+    var type = cOpts.colorscaletype || 'linear';
     var baseColorFn = makeColorScaleFunc(extractScale(trace), opts);
 
     if(type !== 'log') return baseColorFn;

@@ -35,7 +35,7 @@ module.exports = function calc(gd, trace, opts) {
     var max = cOpts.max;
     var mid = cOpts.mid;
 
-    var scaleType = cOpts.colorscaletype || cOpts.type || 'linear';
+    var scaleType = cOpts.colorscaletype || 'linear';
     var isLog = scaleType === 'log';
 
     if(isLog) {
