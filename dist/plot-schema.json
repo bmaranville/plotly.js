@@ -1836,6 +1836,16 @@
           },
           "valType": "colorscale"
         },
+        "colorscaletype": {
+          "description": "Sets the colorscale type. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+          "dflt": "linear",
+          "editType": "calc",
+          "valType": "enumerated",
+          "values": [
+            "linear",
+            "log"
+          ]
+        },
         "description": "",
         "editType": "calc",
         "reversescale": {
@@ -2822,7 +2832,7 @@
         "valType": "boolean"
       },
       "hoverdistance": {
-        "description": "Sets the default distance (in pixels) to look for data to add hover labels (-1 means no cutoff, 0 means no looking for data). This is only a real distance for hovering on point-like objects, like scatter points. For area-like objects (bars, scatter fills, etc) hovering is on inside the area and off outside, but these objects will not supersede hover on point-like objects in case of conflict.",
+        "description": "Sets the default distance (in pixels) to look for data to add hover labels (-1 means no cutoff, 0 means no looking for data). This is only a real distance for hovering on point-like objects, like scatter points. For area-like objects (bars, scatter fills, etc) hovering is on inside the area and off outside, but these objects will not supersede hover on point-like objects in case of conflict. For hovermodes *x*, *y*, *x unified* and *y unified* on a category axis, only points that fall in the hovered category are shown in the hover label, regardless of this distance.",
         "dflt": 20,
         "editType": "none",
         "min": -1,
@@ -17324,6 +17334,16 @@
             },
             "valType": "colorscale"
           },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
+          },
           "cornerradius": {
             "description": "Sets the rounding of corners. May be an integer number of pixels, or a percentage of bar width (as a string ending in %). Defaults to `layout.barcornerradius`. In stack or relative barmode, the first trace to set cornerradius is used for the whole stack.",
             "editType": "calc",
@@ -17391,6 +17411,16 @@
                 "autocolorscale": false
               },
               "valType": "colorscale"
+            },
+            "colorscaletype": {
+              "description": "Sets the colorscale type. Has an effect only if in `marker.line.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+              "dflt": "linear",
+              "editType": "calc",
+              "valType": "enumerated",
+              "values": [
+                "linear",
+                "log"
+              ]
             },
             "editType": "calc",
             "reversescale": {
@@ -19083,6 +19113,16 @@
             },
             "valType": "colorscale"
           },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
+          },
           "editType": "calc",
           "line": {
             "autocolorscale": {
@@ -19145,6 +19185,16 @@
                 "autocolorscale": false
               },
               "valType": "colorscale"
+            },
+            "colorscaletype": {
+              "description": "Sets the colorscale type. Has an effect only if in `marker.line.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+              "dflt": "linear",
+              "editType": "calc",
+              "valType": "enumerated",
+              "values": [
+                "linear",
+                "log"
+              ]
             },
             "editType": "calc",
             "reversescale": {
@@ -23697,6 +23747,16 @@
           },
           "valType": "colorscale"
         },
+        "colorscaletype": {
+          "description": "Sets the colorscale type. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+          "dflt": "linear",
+          "editType": "calc",
+          "valType": "enumerated",
+          "values": [
+            "linear",
+            "log"
+          ]
+        },
         "customdata": {
           "description": "Assigns extra data each datum. This may be useful when listening to hover, click and selection events. Note that, *scatter* traces also appends customdata items in the markers DOM elements",
           "editType": "calc",
@@ -24842,6 +24902,16 @@
             "autocolorscale": false
           },
           "valType": "colorscale"
+        },
+        "colorscaletype": {
+          "description": "Sets the colorscale type. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+          "dflt": "linear",
+          "editType": "calc",
+          "valType": "enumerated",
+          "values": [
+            "linear",
+            "log"
+          ]
         },
         "customdata": {
           "description": "Assigns extra data each datum. This may be useful when listening to hover, click and selection events. Note that, *scatter* traces also appends customdata items in the markers DOM elements",
@@ -26017,6 +26087,16 @@
             "autocolorscale": false
           },
           "valType": "colorscale"
+        },
+        "colorscaletype": {
+          "description": "Sets the colorscale type. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+          "dflt": "linear",
+          "editType": "calc",
+          "valType": "enumerated",
+          "values": [
+            "linear",
+            "log"
+          ]
         },
         "customdata": {
           "description": "Assigns extra data each datum. This may be useful when listening to hover, click and selection events. Note that, *scatter* traces also appends customdata items in the markers DOM elements",
@@ -27216,6 +27296,16 @@
             "autocolorscale": false
           },
           "valType": "colorscale"
+        },
+        "colorscaletype": {
+          "description": "Sets the colorscale type. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+          "dflt": "linear",
+          "editType": "calc",
+          "valType": "enumerated",
+          "values": [
+            "linear",
+            "log"
+          ]
         },
         "connectgaps": {
           "description": "Determines whether or not gaps (i.e. {nan} or missing values) in the `z` data are filled in. It is defaulted to true if `z` is a one dimensional array otherwise it is defaulted to false.",
@@ -28899,6 +28989,16 @@
           },
           "valType": "colorscale"
         },
+        "colorscaletype": {
+          "description": "Sets the colorscale type. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+          "dflt": "linear",
+          "editType": "calc",
+          "valType": "enumerated",
+          "values": [
+            "linear",
+            "log"
+          ]
+        },
         "contours": {
           "coloring": {
             "description": "Determines the coloring method showing the contour values. If *fill*, coloring is done evenly between each contour level If *lines*, coloring is done on the contour lines. If *none*, no coloring is applied on this trace.",
@@ -30066,6 +30166,16 @@
             "autocolorscale": false
           },
           "valType": "colorscale"
+        },
+        "colorscaletype": {
+          "description": "Sets the colorscale type. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+          "dflt": "linear",
+          "editType": "calc",
+          "valType": "enumerated",
+          "values": [
+            "linear",
+            "log"
+          ]
         },
         "customdata": {
           "description": "Assigns extra data each datum. This may be useful when listening to hover, click and selection events. Note that, *scatter* traces also appends customdata items in the markers DOM elements",
@@ -31685,6 +31795,16 @@
             },
             "valType": "colorscale"
           },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
+          },
           "editType": "calc",
           "line": {
             "autocolorscale": {
@@ -31747,6 +31867,16 @@
                 "autocolorscale": false
               },
               "valType": "colorscale"
+            },
+            "colorscaletype": {
+              "description": "Sets the colorscale type. Has an effect only if in `marker.line.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+              "dflt": "linear",
+              "editType": "calc",
+              "valType": "enumerated",
+              "values": [
+                "linear",
+                "log"
+              ]
             },
             "editType": "calc",
             "reversescale": {
@@ -33840,6 +33970,16 @@
             "autocolorscale": false
           },
           "valType": "colorscale"
+        },
+        "colorscaletype": {
+          "description": "Sets the colorscale type. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+          "dflt": "linear",
+          "editType": "calc",
+          "valType": "enumerated",
+          "values": [
+            "linear",
+            "log"
+          ]
         },
         "connectgaps": {
           "description": "Determines whether or not gaps (i.e. {nan} or missing values) in the `z` data are filled in. It is defaulted to true if `z` is a one dimensional array and `zsmooth` is not false; otherwise it is defaulted to false.",
@@ -35960,6 +36100,16 @@
             },
             "valType": "colorscale"
           },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
+          },
           "cornerradius": {
             "description": "Sets the rounding of corners. May be an integer number of pixels, or a percentage of bar width (as a string ending in %). Defaults to `layout.barcornerradius`. In stack or relative barmode, the first trace to set cornerradius is used for the whole stack.",
             "editType": "calc",
@@ -36027,6 +36177,16 @@
                 "autocolorscale": false
               },
               "valType": "colorscale"
+            },
+            "colorscaletype": {
+              "description": "Sets the colorscale type. Has an effect only if in `marker.line.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+              "dflt": "linear",
+              "editType": "calc",
+              "valType": "enumerated",
+              "values": [
+                "linear",
+                "log"
+              ]
             },
             "editType": "calc",
             "reversescale": {
@@ -37324,6 +37484,16 @@
             "autocolorscale": false
           },
           "valType": "colorscale"
+        },
+        "colorscaletype": {
+          "description": "Sets the colorscale type. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+          "dflt": "linear",
+          "editType": "calc",
+          "valType": "enumerated",
+          "values": [
+            "linear",
+            "log"
+          ]
         },
         "customdata": {
           "description": "Assigns extra data each datum. This may be useful when listening to hover, click and selection events. Note that, *scatter* traces also appends customdata items in the markers DOM elements",
@@ -38702,6 +38872,16 @@
             "autocolorscale": false
           },
           "valType": "colorscale"
+        },
+        "colorscaletype": {
+          "description": "Sets the colorscale type. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+          "dflt": "linear",
+          "editType": "calc",
+          "valType": "enumerated",
+          "values": [
+            "linear",
+            "log"
+          ]
         },
         "contours": {
           "coloring": {
@@ -40820,6 +41000,16 @@
               "autocolorscale": false
             },
             "valType": "colorscale"
+          },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if colors is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
           },
           "editType": "calc",
           "line": {
@@ -43799,6 +43989,16 @@
           },
           "valType": "colorscale"
         },
+        "colorscaletype": {
+          "description": "Sets the colorscale type. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+          "dflt": "linear",
+          "editType": "calc",
+          "valType": "enumerated",
+          "values": [
+            "linear",
+            "log"
+          ]
+        },
         "contour": {
           "color": {
             "description": "Sets the color of the contour lines.",
@@ -45167,6 +45367,16 @@
             "autocolorscale": false
           },
           "valType": "colorscale"
+        },
+        "colorscaletype": {
+          "description": "Sets the colorscale type. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+          "dflt": "linear",
+          "editType": "calc",
+          "valType": "enumerated",
+          "values": [
+            "linear",
+            "log"
+          ]
         },
         "contour": {
           "color": {
@@ -47469,6 +47679,16 @@
             },
             "valType": "colorscale"
           },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if in `line.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
+          },
           "editType": "calc",
           "hovertemplate": {
             "description": "Template string used for rendering the information that appear on hover box. Note that this will override `hoverinfo`. Variables are inserted using %{variable}, for example \"y: %{y}\" as well as %{xother}, {%_xother}, {%_xother_}, {%xother_}. When showing info for several points, *xother* will be added to those with different x positions from the first point. An underscore before or after *(x|y)other* will add a space on that side, only when this field is shown. Numbers are formatted using d3-format's syntax %{variable:d3-format}, for example \"Price: %{y:$.2f}\". https://github.com/d3/d3-format/tree/v1.4.5#d3-format for details on the formatting syntax. Dates are formatted using d3-time-format's syntax %{variable|d3-time-format}, for example \"Day: %{2019-01-01|%A}\". https://github.com/d3/d3-time-format/tree/v2.2.3#locale_format for details on the date formatting syntax. Variables that can't be found will be replaced with the specifier. For example, a template of \"data: %{x}, %{y}\" will result in a value of \"data: 1, %{y}\" if x is 1 and y is missing. Variables with an undefined value will be replaced with the fallback value. The variables available in `hovertemplate` are the ones emitted as event data described at this link https://plotly.com/javascript/plotlyjs-events/#event-data. Additionally, all attributes that can be specified per-point (the ones that are `arrayOk: true`) are available.  Finally, the template string has access to variables `count` and `probability`. Anything contained in tag `<extra>` is displayed in the secondary box, for example `<extra>%{fullData.name}</extra>`. To hide the secondary box completely, use an empty tag `<extra></extra>`.",
@@ -48763,6 +48983,16 @@
               "autocolorscale": false
             },
             "valType": "colorscale"
+          },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if in `line.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
           },
           "editType": "calc",
           "reversescale": {
@@ -51152,6 +51382,16 @@
             },
             "valType": "colorscale"
           },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
+          },
           "editType": "calc",
           "line": {
             "dash": {
@@ -52459,13 +52699,13 @@
             "valType": "number"
           },
           "x": {
-            "description": "The normalized horizontal position of the node.",
+            "description": "The normalized position of the node center along the flow axis, measured from the source end. For `orientation` *h* the flow axis is horizontal. For `orientation` *v* the flow axis is vertical. With `direction` *reversed* the source end is the right or bottom edge.",
             "dflt": [],
             "editType": "calc",
             "valType": "data_array"
           },
           "y": {
-            "description": "The normalized vertical position of the node.",
+            "description": "The normalized position of the node center across the flow axis. For `orientation` *h* the value counts down from the top edge. For `orientation` *v* the value counts from the left edge. The value does not depend on `direction`.",
             "dflt": [],
             "editType": "calc",
             "valType": "data_array"
@@ -54021,6 +54261,16 @@
             },
             "valType": "colorscale"
           },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
+          },
           "editType": "calc",
           "gradient": {
             "color": {
@@ -54107,6 +54357,16 @@
                 "autocolorscale": false
               },
               "valType": "colorscale"
+            },
+            "colorscaletype": {
+              "description": "Sets the colorscale type. Has an effect only if in `marker.line.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+              "dflt": "linear",
+              "editType": "calc",
+              "valType": "enumerated",
+              "values": [
+                "linear",
+                "log"
+              ]
             },
             "dash": {
               "arrayOk": true,
@@ -56416,6 +56676,16 @@
             },
             "valType": "colorscale"
           },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if in `line.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
+          },
           "dash": {
             "description": "Sets the dash style of the lines.",
             "dflt": "solid",
@@ -57111,6 +57381,16 @@
             },
             "valType": "colorscale"
           },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
+          },
           "editType": "calc",
           "line": {
             "autocolorscale": {
@@ -57173,6 +57453,16 @@
                 "autocolorscale": false
               },
               "valType": "colorscale"
+            },
+            "colorscaletype": {
+              "description": "Sets the colorscale type. Has an effect only if in `marker.line.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+              "dflt": "linear",
+              "editType": "calc",
+              "valType": "enumerated",
+              "values": [
+                "linear",
+                "log"
+              ]
             },
             "editType": "calc",
             "reversescale": {
@@ -58733,6 +59023,16 @@
             },
             "valType": "colorscale"
           },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
+          },
           "editType": "calc",
           "gradient": {
             "color": {
@@ -58818,6 +59118,16 @@
                 "autocolorscale": false
               },
               "valType": "colorscale"
+            },
+            "colorscaletype": {
+              "description": "Sets the colorscale type. Has an effect only if in `marker.line.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+              "dflt": "linear",
+              "editType": "calc",
+              "valType": "enumerated",
+              "values": [
+                "linear",
+                "log"
+              ]
             },
             "dash": {
               "arrayOk": true,
@@ -60805,6 +61115,16 @@
             },
             "valType": "colorscale"
           },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
+          },
           "editType": "calc",
           "gradient": {
             "color": {
@@ -60890,6 +61210,16 @@
                 "autocolorscale": false
               },
               "valType": "colorscale"
+            },
+            "colorscaletype": {
+              "description": "Sets the colorscale type. Has an effect only if in `marker.line.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+              "dflt": "linear",
+              "editType": "calc",
+              "valType": "enumerated",
+              "values": [
+                "linear",
+                "log"
+              ]
             },
             "dash": {
               "arrayOk": true,
@@ -62987,6 +63317,16 @@
             },
             "valType": "colorscale"
           },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
+          },
           "editType": "calc",
           "line": {
             "autocolorscale": {
@@ -63049,6 +63389,16 @@
                 "autocolorscale": false
               },
               "valType": "colorscale"
+            },
+            "colorscaletype": {
+              "description": "Sets the colorscale type. Has an effect only if in `marker.line.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+              "dflt": "linear",
+              "editType": "calc",
+              "valType": "enumerated",
+              "values": [
+                "linear",
+                "log"
+              ]
             },
             "editType": "calc",
             "reversescale": {
@@ -65084,6 +65434,16 @@
             },
             "valType": "colorscale"
           },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
+          },
           "editType": "calc",
           "opacity": {
             "arrayOk": true,
@@ -66459,6 +66819,16 @@
             },
             "valType": "colorscale"
           },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
+          },
           "editType": "calc",
           "gradient": {
             "color": {
@@ -66544,6 +66914,16 @@
                 "autocolorscale": false
               },
               "valType": "colorscale"
+            },
+            "colorscaletype": {
+              "description": "Sets the colorscale type. Has an effect only if in `marker.line.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+              "dflt": "linear",
+              "editType": "calc",
+              "valType": "enumerated",
+              "values": [
+                "linear",
+                "log"
+              ]
             },
             "dash": {
               "arrayOk": true,
@@ -68509,6 +68889,16 @@
             },
             "valType": "colorscale"
           },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
+          },
           "editType": "calc",
           "line": {
             "autocolorscale": {
@@ -68571,6 +68961,16 @@
                 "autocolorscale": false
               },
               "valType": "colorscale"
+            },
+            "colorscaletype": {
+              "description": "Sets the colorscale type. Has an effect only if in `marker.line.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+              "dflt": "linear",
+              "editType": "calc",
+              "valType": "enumerated",
+              "values": [
+                "linear",
+                "log"
+              ]
             },
             "editType": "calc",
             "reversescale": {
@@ -70508,6 +70908,16 @@
             },
             "valType": "colorscale"
           },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
+          },
           "editType": "calc",
           "gradient": {
             "color": {
@@ -70593,6 +71003,16 @@
                 "autocolorscale": false
               },
               "valType": "colorscale"
+            },
+            "colorscaletype": {
+              "description": "Sets the colorscale type. Has an effect only if in `marker.line.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+              "dflt": "linear",
+              "editType": "calc",
+              "valType": "enumerated",
+              "values": [
+                "linear",
+                "log"
+              ]
             },
             "dash": {
               "arrayOk": true,
@@ -72582,6 +73002,16 @@
             },
             "valType": "colorscale"
           },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
+          },
           "editType": "calc",
           "gradient": {
             "color": {
@@ -72667,6 +73097,16 @@
                 "autocolorscale": false
               },
               "valType": "colorscale"
+            },
+            "colorscaletype": {
+              "description": "Sets the colorscale type. Has an effect only if in `marker.line.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+              "dflt": "linear",
+              "editType": "calc",
+              "valType": "enumerated",
+              "values": [
+                "linear",
+                "log"
+              ]
             },
             "dash": {
               "arrayOk": true,
@@ -74607,6 +75047,16 @@
             },
             "valType": "colorscale"
           },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
+          },
           "editType": "calc",
           "line": {
             "autocolorscale": {
@@ -74669,6 +75119,16 @@
                 "autocolorscale": false
               },
               "valType": "colorscale"
+            },
+            "colorscaletype": {
+              "description": "Sets the colorscale type. Has an effect only if in `marker.line.color` is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+              "dflt": "linear",
+              "editType": "calc",
+              "valType": "enumerated",
+              "values": [
+                "linear",
+                "log"
+              ]
             },
             "editType": "calc",
             "reversescale": {
@@ -76059,6 +76519,16 @@
             "autocolorscale": false
           },
           "valType": "colorscale"
+        },
+        "colorscaletype": {
+          "description": "Sets the colorscale type. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+          "dflt": "linear",
+          "editType": "calc",
+          "valType": "enumerated",
+          "values": [
+            "linear",
+            "log"
+          ]
         },
         "customdata": {
           "description": "Assigns extra data each datum. This may be useful when listening to hover, click and selection events. Note that, *scatter* traces also appends customdata items in the markers DOM elements",
@@ -77831,6 +78301,16 @@
             },
             "valType": "colorscale"
           },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if colors is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
+          },
           "editType": "calc",
           "line": {
             "color": {
@@ -78924,6 +79404,16 @@
             "autocolorscale": false
           },
           "valType": "colorscale"
+        },
+        "colorscaletype": {
+          "description": "Sets the colorscale type. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+          "dflt": "linear",
+          "editType": "calc",
+          "valType": "enumerated",
+          "values": [
+            "linear",
+            "log"
+          ]
         },
         "connectgaps": {
           "description": "Determines whether or not gaps (i.e. {nan} or missing values) in the `z` data are filled in.",
@@ -81714,6 +82204,16 @@
             },
             "valType": "colorscale"
           },
+          "colorscaletype": {
+            "description": "Sets the colorscale type. Has an effect only if colors is set to a numerical array. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+            "dflt": "linear",
+            "editType": "calc",
+            "valType": "enumerated",
+            "values": [
+              "linear",
+              "log"
+            ]
+          },
           "cornerradius": {
             "description": "Sets the maximum rounding of corners (in px).",
             "dflt": 0,
@@ -84403,6 +84903,16 @@
             "autocolorscale": false
           },
           "valType": "colorscale"
+        },
+        "colorscaletype": {
+          "description": "Sets the colorscale type. If `\"log\"`, the colorscale and colorbar will be configured for logarithmic data.",
+          "dflt": "linear",
+          "editType": "calc",
+          "valType": "enumerated",
+          "values": [
+            "linear",
+            "log"
+          ]
         },
         "contour": {
           "color": {

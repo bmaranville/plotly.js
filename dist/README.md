@@ -43,7 +43,7 @@ The main plotly.js bundles weight in at:
 
 | plotly.js | plotly.min.js | plotly.min.js + gzip | plotly-with-meta.js |
 |-----------|---------------|----------------------|---------------------|
-| 10.2 MB | 4.84 MB | 1.49 MB | 10.5 MB |
+| 10.2 MB | 4.84 MB | 1.48 MB | 10.5 MB |
 
 #### CDN links
 > https://cdn.plot.ly/plotly-4.3.0.js
@@ -91,7 +91,7 @@ The `basic` partial bundle contains trace modules `bar`, `pie` and `scatter`.
 
 | Raw size | Minified size | Minified + gzip size |
 |------|-----------------|------------------------|
-| 2.97 MB | 1.2 MB | 403 kB |
+| 2.98 MB | 1.21 MB | 401 kB |
 
 #### CDN links
 > https://cdn.plot.ly/plotly-basic-4.3.0.js
@@ -114,7 +114,7 @@ The `cartesian` partial bundle contains trace modules `bar`, `box`, `contour`, `
 
 | Raw size | Minified size | Minified + gzip size |
 |------|-----------------|------------------------|
-| 3.74 MB | 1.52 MB | 507 kB |
+| 3.75 MB | 1.52 MB | 503 kB |
 
 #### CDN links
 > https://cdn.plot.ly/plotly-cartesian-4.3.0.js
@@ -137,7 +137,7 @@ The `geo` partial bundle contains trace modules `choropleth`, `scatter` and `sca
 
 | Raw size | Minified size | Minified + gzip size |
 |------|-----------------|------------------------|
-| 3.42 MB | 1.41 MB | 472 kB |
+| 3.42 MB | 1.41 MB | 470 kB |
 
 #### CDN links
 > https://cdn.plot.ly/plotly-geo-4.3.0.js
@@ -160,7 +160,7 @@ The `gl3d` partial bundle contains trace modules `cone`, `isosurface`, `mesh3d`,
 
 | Raw size | Minified size | Minified + gzip size |
 |------|-----------------|------------------------|
-| 4.47 MB | 1.76 MB | 566 kB |
+| 4.48 MB | 1.77 MB | 562 kB |
 
 #### CDN links
 > https://cdn.plot.ly/plotly-gl3d-4.3.0.js
@@ -183,7 +183,7 @@ The `gl2d` partial bundle contains trace modules `parcoords`, `scatter`, `scatte
 
 | Raw size | Minified size | Minified + gzip size |
 |------|-----------------|------------------------|
-| 3.71 MB | 1.5 MB | 504 kB |
+| 3.72 MB | 1.5 MB | 501 kB |
 
 #### CDN links
 > https://cdn.plot.ly/plotly-gl2d-4.3.0.js
@@ -206,7 +206,7 @@ The `map` partial bundle contains trace modules `choroplethmap`, `densitymap`, `
 
 | Raw size | Minified size | Minified + gzip size |
 |------|-----------------|------------------------|
-| 5.43 MB | 2.98 MB | 894 kB |
+| 5.43 MB | 2.98 MB | 889 kB |
 
 #### CDN links
 > https://cdn.plot.ly/plotly-map-4.3.0.js
@@ -229,7 +229,7 @@ The `finance` partial bundle contains trace modules `bar`, `candlestick`, `funne
 
 | Raw size | Minified size | Minified + gzip size |
 |------|-----------------|------------------------|
-| 3.22 MB | 1.31 MB | 438 kB |
+| 3.23 MB | 1.31 MB | 435 kB |
 
 #### CDN links
 > https://cdn.plot.ly/plotly-finance-4.3.0.js
@@ -252,7 +252,7 @@ The `strict` partial bundle contains trace modules `bar`, `barpolar`, `box`, `ca
 
 | Raw size | Minified size | Minified + gzip size |
 |------|-----------------|------------------------|
-| 11 MB | 5.19 MB | 1.59 MB |
+| 11 MB | 5.19 MB | 1.58 MB |
 
 #### CDN links
 > https://cdn.plot.ly/plotly-strict-4.3.0.js

@@ -614,6 +614,11 @@ export namespace _internal {
          */
         colorscale?: ColorScale;
         /**
+         * Sets the colorscale type. Has an effect only if in `marker.line.color` is set to a numerical array. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+         * @default 'linear'
+         */
+        colorscaletype?: 'linear' | 'log';
+        /**
          * Sets the dash style of lines. Set to a dash type string (*solid*, *dot*, *dash*, *longdash*, *dashdot*, or *longdashdot*) or a dash length list in px (eg *5px,10px,2px,2px*).
          * @default 'solid'
          */
@@ -673,6 +678,11 @@ export namespace _internal {
          * Setting this also sets: autocolorscale = false
          */
         colorscale?: ColorScale;
+        /**
+         * Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+         * @default 'linear'
+         */
+        colorscaletype?: 'linear' | 'log';
         gradient?: {
             /** Sets the final color of the gradient fill: the center color for radial, the right for horizontal, or the bottom for vertical. */
             color?: Color | Color[] | TypedArray;
@@ -896,6 +906,11 @@ export interface BarData {
          * Setting this also sets: autocolorscale = false
          */
         colorscale?: ColorScale;
+        /**
+         * Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+         * @default 'linear'
+         */
+        colorscaletype?: 'linear' | 'log';
         /** Sets the rounding of corners. May be an integer number of pixels, or a percentage of bar width (as a string ending in %). Defaults to `layout.barcornerradius`. In stack or relative barmode, the first trace to set cornerradius is used for the whole stack. */
         cornerradius?: any;
         line?: _internal.Line;
@@ -1152,6 +1167,11 @@ export interface BarpolarData {
          * Setting this also sets: autocolorscale = false
          */
         colorscale?: ColorScale;
+        /**
+         * Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+         * @default 'linear'
+         */
+        colorscaletype?: 'linear' | 'log';
         line?: _internal.Line;
         /**
          * Sets the opacity of the bars.
@@ -2300,6 +2320,11 @@ export interface ChoroplethData {
      * Setting this also sets: autocolorscale = false
      */
     colorscale?: ColorScale;
+    /**
+     * Sets the colorscale type. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+     * @default 'linear'
+     */
+    colorscaletype?: 'linear' | 'log';
     /** Assigns extra data each datum. This may be useful when listening to hover, click and selection events. Note that, *scatter* traces also appends customdata items in the markers DOM elements */
     customdata?: Datum[] | Datum[][] | TypedArray;
     /**
@@ -2453,6 +2478,11 @@ export interface ChoroplethmapData {
      * Setting this also sets: autocolorscale = false
      */
     colorscale?: ColorScale;
+    /**
+     * Sets the colorscale type. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+     * @default 'linear'
+     */
+    colorscaletype?: 'linear' | 'log';
     /** Assigns extra data each datum. This may be useful when listening to hover, click and selection events. Note that, *scatter* traces also appends customdata items in the markers DOM elements */
     customdata?: Datum[] | Datum[][] | TypedArray;
     /**
@@ -2621,6 +2651,11 @@ export interface ConeData {
      * Setting this also sets: autocolorscale = false
      */
     colorscale?: ColorScale;
+    /**
+     * Sets the colorscale type. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+     * @default 'linear'
+     */
+    colorscaletype?: 'linear' | 'log';
     /** Assigns extra data each datum. This may be useful when listening to hover, click and selection events. Note that, *scatter* traces also appends customdata items in the markers DOM elements */
     customdata?: Datum[] | Datum[][] | TypedArray;
     /**
@@ -2776,6 +2811,11 @@ export interface ContourData {
      * Setting this also sets: autocolorscale = false
      */
     colorscale?: ColorScale;
+    /**
+     * Sets the colorscale type. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+     * @default 'linear'
+     */
+    colorscaletype?: 'linear' | 'log';
     /** Determines whether or not gaps (i.e. {nan} or missing values) in the `z` data are filled in. It is defaulted to true if `z` is a one dimensional array otherwise it is defaulted to false. */
     connectgaps?: boolean;
     /**
@@ -3120,6 +3160,11 @@ export interface ContourcarpetData {
      */
     colorscale?: ColorScale;
     /**
+     * Sets the colorscale type. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+     * @default 'linear'
+     */
+    colorscaletype?: 'linear' | 'log';
+    /**
      * Setting this also sets: autocontour = false, role = "object"
      */
     contours?: {
@@ -3332,6 +3377,11 @@ export interface DensitymapData {
      * Setting this also sets: autocolorscale = false
      */
     colorscale?: ColorScale;
+    /**
+     * Sets the colorscale type. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+     * @default 'linear'
+     */
+    colorscaletype?: 'linear' | 'log';
     /** Assigns extra data each datum. This may be useful when listening to hover, click and selection events. Note that, *scatter* traces also appends customdata items in the markers DOM elements */
     customdata?: Datum[] | Datum[][] | TypedArray;
     /**
@@ -3569,6 +3619,11 @@ export interface FunnelData {
          * Setting this also sets: autocolorscale = false
          */
         colorscale?: ColorScale;
+        /**
+         * Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+         * @default 'linear'
+         */
+        colorscaletype?: 'linear' | 'log';
         line?: _internal.Line;
         /**
          * Sets the opacity of the bars.
@@ -3855,6 +3910,11 @@ export interface HeatmapData {
      * Setting this also sets: autocolorscale = false
      */
     colorscale?: ColorScale;
+    /**
+     * Sets the colorscale type. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+     * @default 'linear'
+     */
+    colorscaletype?: 'linear' | 'log';
     /** Determines whether or not gaps (i.e. {nan} or missing values) in the `z` data are filled in. It is defaulted to true if `z` is a one dimensional array and `zsmooth` is not false; otherwise it is defaulted to false. */
     connectgaps?: boolean;
     /** Assigns extra data each datum. This may be useful when listening to hover, click and selection events. Note that, *scatter* traces also appends customdata items in the markers DOM elements */
@@ -4260,6 +4320,11 @@ export interface HistogramData {
          * Setting this also sets: autocolorscale = false
          */
         colorscale?: ColorScale;
+        /**
+         * Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+         * @default 'linear'
+         */
+        colorscaletype?: 'linear' | 'log';
         /** Sets the rounding of corners. May be an integer number of pixels, or a percentage of bar width (as a string ending in %). Defaults to `layout.barcornerradius`. In stack or relative barmode, the first trace to set cornerradius is used for the whole stack. */
         cornerradius?: any;
         line?: _internal.Line;
@@ -4443,6 +4508,11 @@ export interface Histogram2dData {
      * Setting this also sets: autocolorscale = false
      */
     colorscale?: ColorScale;
+    /**
+     * Sets the colorscale type. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+     * @default 'linear'
+     */
+    colorscaletype?: 'linear' | 'log';
     /** Assigns extra data each datum. This may be useful when listening to hover, click and selection events. Note that, *scatter* traces also appends customdata items in the markers DOM elements */
     customdata?: Datum[] | Datum[][] | TypedArray;
     /**
@@ -4658,6 +4728,11 @@ export interface Histogram2dcontourData {
      * Setting this also sets: autocolorscale = false
      */
     colorscale?: ColorScale;
+    /**
+     * Sets the colorscale type. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+     * @default 'linear'
+     */
+    colorscaletype?: 'linear' | 'log';
     /**
      * Setting this also sets: autocontour = false, role = "object"
      */
@@ -5006,6 +5081,11 @@ export interface IcicleData {
          * Setting this also sets: autocolorscale = false
          */
         colorscale?: ColorScale;
+        /**
+         * Sets the colorscale type. Has an effect only if colors is set to a numerical array. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+         * @default 'linear'
+         */
+        colorscaletype?: 'linear' | 'log';
         line?: _internal.Line;
         /** Sets the pattern within the marker. */
         pattern?: Pattern;
@@ -5590,6 +5670,11 @@ export interface IsosurfaceData {
      * Setting this also sets: autocolorscale = false
      */
     colorscale?: ColorScale;
+    /**
+     * Sets the colorscale type. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+     * @default 'linear'
+     */
+    colorscaletype?: 'linear' | 'log';
     contour?: {
         /**
          * Sets the color of the contour lines.
@@ -5866,6 +5951,11 @@ export interface Mesh3dData {
      * Setting this also sets: autocolorscale = false
      */
     colorscale?: ColorScale;
+    /**
+     * Sets the colorscale type. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+     * @default 'linear'
+     */
+    colorscaletype?: 'linear' | 'log';
     contour?: {
         /**
          * Sets the color of the contour lines.
@@ -6343,6 +6433,11 @@ export interface ParcatsData {
          * Setting this also sets: autocolorscale = false
          */
         colorscale?: ColorScale;
+        /**
+         * Sets the colorscale type. Has an effect only if in `line.color` is set to a numerical array. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+         * @default 'linear'
+         */
+        colorscaletype?: 'linear' | 'log';
         /** Template string used for rendering the information that appear on hover box. Note that this will override `hoverinfo`. Variables are inserted using %{variable}, for example "y: %{y}" as well as %{xother}, {%_xother}, {%_xother_}, {%xother_}. When showing info for several points, *xother* will be added to those with different x positions from the first point. An underscore before or after *(x|y)other* will add a space on that side, only when this field is shown. Numbers are formatted using d3-format's syntax %{variable:d3-format}, for example "Price: %{y:$.2f}". https://github.com/d3/d3-format/tree/v1.4.5#d3-format for details on the formatting syntax. Dates are formatted using d3-time-format's syntax %{variable|d3-time-format}, for example "Day: %{2019-01-01|%A}". https://github.com/d3/d3-time-format/tree/v2.2.3#locale_format for details on the date formatting syntax. Variables that can't be found will be replaced with the specifier. For example, a template of "data: %{x}, %{y}" will result in a value of "data: 1, %{y}" if x is 1 and y is missing. Variables with an undefined value will be replaced with the fallback value. The variables available in `hovertemplate` are the ones emitted as event data described at this link https://plotly.com/javascript/plotlyjs-events/#event-data. Additionally, all attributes that can be specified per-point (the ones that are `arrayOk: true`) are available.  Finally, the template string has access to variables `count` and `probability`. Anything contained in tag `<extra>` is displayed in the secondary box, for example `<extra>%{fullData.name}</extra>`. To hide the secondary box completely, use an empty tag `<extra></extra>`. */
         hovertemplate?: string;
         /**
@@ -6487,6 +6582,11 @@ export interface ParcoordsData {
          * Setting this also sets: autocolorscale = false
          */
         colorscale?: ColorScale;
+        /**
+         * Sets the colorscale type. Has an effect only if in `line.color` is set to a numerical array. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+         * @default 'linear'
+         */
+        colorscaletype?: 'linear' | 'log';
         /**
          * Reverses the color mapping if true. Has an effect only if in `line.color` is set to a numerical array. If true, `line.cmin` will correspond to the last color in the array and `line.cmax` will correspond to the first color.
          * @default false
@@ -6790,6 +6890,11 @@ export interface QuiverData {
          * Setting this also sets: autocolorscale = false
          */
         colorscale?: ColorScale;
+        /**
+         * Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+         * @default 'linear'
+         */
+        colorscaletype?: 'linear' | 'log';
         line?: {
             /**
              * Sets the dash style of lines. Set to a dash type string (*solid*, *dot*, *dash*, *longdash*, *dashdot*, or *longdashdot*) or a dash length list in px (eg *5px,10px,2px,2px*).
@@ -7620,6 +7725,11 @@ export interface Scatter3dData {
          */
         colorscale?: ColorScale;
         /**
+         * Sets the colorscale type. Has an effect only if in `line.color` is set to a numerical array. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+         * @default 'linear'
+         */
+        colorscaletype?: 'linear' | 'log';
+        /**
          * Sets the dash style of the lines.
          * @default 'solid'
          */
@@ -7674,6 +7784,11 @@ export interface Scatter3dData {
          * Setting this also sets: autocolorscale = false
          */
         colorscale?: ColorScale;
+        /**
+         * Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+         * @default 'linear'
+         */
+        colorscaletype?: 'linear' | 'log';
         line?: {
             /**
              * Determines whether the colorscale is a default palette (`autocolorscale: true`) or the palette determined by `marker.line.colorscale`. Has an effect only if in `marker.line.color` is set to a numerical array. In case `colorscale` is unspecified or `autocolorscale` is true, the default palette will be chosen according to whether numbers in the `color` array are all positive, all negative or mixed.
@@ -7706,6 +7821,11 @@ export interface Scatter3dData {
              * Setting this also sets: autocolorscale = false
              */
             colorscale?: ColorScale;
+            /**
+             * Sets the colorscale type. Has an effect only if in `marker.line.color` is set to a numerical array. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+             * @default 'linear'
+             */
+            colorscaletype?: 'linear' | 'log';
             /**
              * Reverses the color mapping if true. Has an effect only if in `marker.line.color` is set to a numerical array. If true, `marker.line.cmin` will correspond to the last color in the array and `marker.line.cmax` will correspond to the first color.
              * @default false
@@ -8251,6 +8371,11 @@ export interface ScattergeoData {
          * Setting this also sets: autocolorscale = false
          */
         colorscale?: ColorScale;
+        /**
+         * Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+         * @default 'linear'
+         */
+        colorscaletype?: 'linear' | 'log';
         gradient?: {
             /** Sets the final color of the gradient fill: the center color for radial, the right for horizontal, or the bottom for vertical. */
             color?: Color | Color[] | TypedArray;
@@ -8820,6 +8945,11 @@ export interface ScattermapData {
          * Setting this also sets: autocolorscale = false
          */
         colorscale?: ColorScale;
+        /**
+         * Sets the colorscale type. Has an effect only if in `marker.color` is set to a numerical array. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+         * @default 'linear'
+         */
+        colorscaletype?: 'linear' | 'log';
         /**
          * Sets the marker opacity.
          * Range: [0, 1]
@@ -9906,6 +10036,11 @@ export interface StreamtubeData {
      * Setting this also sets: autocolorscale = false
      */
     colorscale?: ColorScale;
+    /**
+     * Sets the colorscale type. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+     * @default 'linear'
+     */
+    colorscaletype?: 'linear' | 'log';
     /** Assigns extra data each datum. This may be useful when listening to hover, click and selection events. Note that, *scatter* traces also appends customdata items in the markers DOM elements */
     customdata?: Datum[] | Datum[][] | TypedArray;
     /**
@@ -10150,6 +10285,11 @@ export interface SunburstData {
          * Setting this also sets: autocolorscale = false
          */
         colorscale?: ColorScale;
+        /**
+         * Sets the colorscale type. Has an effect only if colors is set to a numerical array. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+         * @default 'linear'
+         */
+        colorscaletype?: 'linear' | 'log';
         line?: _internal.Line;
         /** Sets the pattern within the marker. */
         pattern?: Pattern;
@@ -10252,6 +10392,11 @@ export interface SurfaceData {
      * Setting this also sets: autocolorscale = false
      */
     colorscale?: ColorScale;
+    /**
+     * Sets the colorscale type. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+     * @default 'linear'
+     */
+    colorscaletype?: 'linear' | 'log';
     /**
      * Determines whether or not gaps (i.e. {nan} or missing values) in the `z` data are filled in.
      * @default false
@@ -10816,6 +10961,11 @@ export interface TreemapData {
          */
         colorscale?: ColorScale;
         /**
+         * Sets the colorscale type. Has an effect only if colors is set to a numerical array. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+         * @default 'linear'
+         */
+        colorscaletype?: 'linear' | 'log';
+        /**
          * Sets the maximum rounding of corners (in px).
          * @default 0
          * Minimum: 0
@@ -11304,6 +11454,11 @@ export interface VolumeData {
      * Setting this also sets: autocolorscale = false
      */
     colorscale?: ColorScale;
+    /**
+     * Sets the colorscale type. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+     * @default 'linear'
+     */
+    colorscaletype?: 'linear' | 'log';
     contour?: {
         /**
          * Sets the color of the contour lines.
@@ -11881,6 +12036,11 @@ export interface ColorAxis {
      * Setting this also sets: autocolorscale = false
      */
     colorscale?: ColorScale;
+    /**
+     * Sets the colorscale type. If `"log"`, the colorscale and colorbar will be configured for logarithmic data.
+     * @default 'linear'
+     */
+    colorscaletype?: 'linear' | 'log';
     /**
      * Reverses the color mapping if true. If true, `cmin` will correspond to the last color in the array and `cmax` will correspond to the first color.
      * @default false
